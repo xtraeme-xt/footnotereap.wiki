@@ -2,7 +2,7 @@
 
 ## Version 0.1 (Alpha) ##
 
-The major tasks and [todos](Todo.md) I want to complete for the upcoming milestone are:
+The major tasks and [todos](Major-Todos) I want to complete for the upcoming milestone are:
 
 **15.** Add a routine to navigate through the local footnote.com folder to double check the IDs to see if additional naming information can be found to validate the current folders (create a new Commands→Tools category). (external tool)
 
@@ -79,4 +79,4 @@ Finishing touches and bug fixes. This is really v1 just in a late beta state
 
 ## Version 1 (Release) ##
 
-Should have all [todo items](Todo.md) 1 through 15, but I may be willing to let 8 and 13 slide. At this point I'll do minor fixes, but I want to take what I learn from foonotereap, download-naa-gov and start working on the generalized framework for collecting data across numerous sites. This gets into the idea of the TVS system, IK's TC, and FS's STR.
+Should have all [todo items](Major-Todos) 1 through 15, but I may be willing to let 8 and 13 slide. At this point I'll do minor fixes, but I want to take what I learn from foonotereap, download-naa-gov and start working on the generalized framework for collecting data across numerous sites. This gets into the idea of the TVS system, IK's TC, and FS's STR.
